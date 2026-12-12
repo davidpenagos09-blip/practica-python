@@ -1,0 +1,1 @@
+print("Iniciando practica de pyhton y Git")
